@@ -1,4 +1,4 @@
-# Welcome to the MorningRain World!
+# Welcome to The MorningRain World!
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut quis neque eget nulla auctor ornare. Curabitur sollicitudin consectetur nisl et luctus. Nam finibus pulvinar suscipit. Maecenas pharetra urna a tortor pulvinar sollicitudin. Duis bibendum consequat nibh a luctus. Aliquam viverra nibh eros, at maximus libero luctus in. Fusce tempus efficitur nunc, vitae gravida ipsum dignissim non. Cras malesuada pulvinar metus nec tempus. Fusce id velit nec tellus pharetra vulputate. Pellentesque condimentum iaculis placerat.
 
@@ -11,3 +11,4 @@ Fusce ut quam vestibulum, tempor erat sed, ornare velit. Quisque ut leo turpis. 
 Sed lacinia pharetra enim fermentum ultricies. Donec aliquam, augue ac maximus vehicula, urna justo maximus libero, sed lobortis lectus mi et ante. Praesent semper enim in dignissim semper. Nunc iaculis magna eget nisi vulputate tincidunt. Nam venenatis sem eget condimentum porta. Donec eleifend nunc non nisl pellentesque blandit. Duis lacus neque, efficitur non enim vitae, porta molestie massa. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Integer id mi ut mi viverra faucibus. Ut justo arcu, ullamcorper vehicula arcu vitae, dapibus ultricies libero. Vivamus fringilla nisl nec massa aliquet rhoncus a et elit.
 
 There you are, have a nice day.
+Thursday, March 16, 2017.
